@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-09 04:11:24 UTC
-# Number of unique domains: 280,463
+# Date: 2026-12-10 04:11:39 UTC
+# Number of unique domains: 280,462
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -210031,7 +210031,6 @@
 0.0.0.0 img.dayerotica.com
 0.0.0.0 img.dayteens.com
 0.0.0.0 img.dirtypornphotos.com
-0.0.0.0 img.dlsite.jp
 0.0.0.0 img.empflix.com
 0.0.0.0 img.gaybeeg.info
 0.0.0.0 img.jav.work
