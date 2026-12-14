@@ -1,6 +1,11 @@
 name: Daily Hosts Merge
 
 on:
+  push:
+    paths:
+      - "merge_hosts.py"
+      - "source.json"
+      - "whitelist"
   schedule:
     - cron: "30 19 * * *"
   workflow_dispatch:
