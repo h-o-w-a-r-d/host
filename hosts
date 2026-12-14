@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-14 08:39:59 UTC
-# Number of unique domains: 282,967
+# Date: 2026-12-14 12:19:27 UTC
+# Number of unique domains: 282,965
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -233134,7 +233134,6 @@
 0.0.0.0 ute.booru.org
 0.0.0.0 vidyartplus.booru.org
 0.0.0.0 waifu.booru.org
-0.0.0.0 booth.pm
 0.0.0.0 www.bootyclapxxx.com
 0.0.0.0 bootydeg.com
 0.0.0.0 cdn.bootydeg.com
@@ -280545,7 +280544,6 @@
 0.0.0.0 redgifs.ai
 0.0.0.0 trashyneverclassy.com
 0.0.0.0 chomikuj.pl
-0.0.0.0 missav.ai
 0.0.0.0 cdn2.pvvstream.pro
 0.0.0.0 analzoofilia.xyz
 0.0.0.0 zoophilia.me
