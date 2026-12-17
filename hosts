@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-17 00:58:42 UTC
-# Number of unique domains: 283,772
+# Date: 2026-12-17 22:55:38 UTC
+# Number of unique domains: 283,769
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -91335,15 +91335,12 @@
 0.0.0.0 ai.m.taobao.com
 0.0.0.0 ai.taobao.com
 0.0.0.0 c-adash.m.taobao.com
-0.0.0.0 click.mz.simba.taobao.com
-0.0.0.0 click.tz.simba.taobao.com
 0.0.0.0 dsp.simba.taobao.com
 0.0.0.0 fav.simba.taobao.com
 0.0.0.0 g.click.taobao.com
 0.0.0.0 h-adashx4yt.ut.taobao.com
 0.0.0.0 m-adash.m.taobao.com
 0.0.0.0 m.simba.taobao.com
-0.0.0.0 mclick.simba.taobao.com
 0.0.0.0 nbsdk-baichuan.taobao.com
 0.0.0.0 openjmacs.m.taobao.com
 0.0.0.0 pindao.huoban.taobao.com
