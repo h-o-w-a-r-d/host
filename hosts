@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-22 01:40:58 UTC
-# Number of unique domains: 285,918
+# Date: 2026-12-22 10:09:13 UTC
+# Number of unique domains: 285,916
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -250290,7 +250290,6 @@
 0.0.0.0 www.izmirescortsitesi.com
 0.0.0.0 my.j91.asia
 0.0.0.0 jabcomix-porn.com
-0.0.0.0 jable.tv
 0.0.0.0 jackboxharddrive.com
 0.0.0.0 www.jackboxharddrive.com
 0.0.0.0 jacksporn.com
@@ -281827,7 +281826,6 @@
 0.0.0.0 en.cuckold.info
 0.0.0.0 en.eroeronews.com
 0.0.0.0 en.ero-video.net
-0.0.0.0 en.jable.tv
 0.0.0.0 en.thehentai.net
 0.0.0.0 en.wav.tv
 0.0.0.0 eporner.pornxx02.com
