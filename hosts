@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-23 23:47:05 UTC
-# Number of unique domains: 286,892
+# Date: 2026-12-24 13:55:38 UTC
+# Number of unique domains: 286,890
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -285408,7 +285408,6 @@
 0.0.0.0 songtell.com
 0.0.0.0 prompt-com.com
 0.0.0.0 duolingoguides.com
-0.0.0.0 deepseek.com
 0.0.0.0 peopleai.com
 0.0.0.0 airportcalgary.com
 0.0.0.0 dogbreedadvice.com
@@ -286450,7 +286449,6 @@
 0.0.0.0 www.songtell.com
 0.0.0.0 www.prompt-com.com
 0.0.0.0 www.duolingoguides.com
-0.0.0.0 www.deepseek.com
 0.0.0.0 www.peopleai.com
 0.0.0.0 www.airportcalgary.com
 0.0.0.0 www.dogbreedadvice.com
