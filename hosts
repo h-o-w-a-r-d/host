@@ -1,6 +1,6 @@
 # Title: Custom Unified Hosts
-# Date: 2026-12-24 23:38:20 UTC
-# Number of unique domains: 286,890
+# Date: 2026-12-25 08:03:55 UTC
+# Number of unique domains: 286,885
 # Sources:
 #   - 中文廣告: https://raw.githubusercontent.com/privacy-protection-tools/anti-AD/master/anti-ad-domains.txt
 #   - 通用廣告: https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/adblock/pro.txt
@@ -220825,7 +220825,6 @@
 0.0.0.0 rule34.xxx
 0.0.0.0 rule34stuck.booru.org
 0.0.0.0 rule34tube.net
-0.0.0.0 rule34video.com
 0.0.0.0 ruleporn.com
 0.0.0.0 rulexxx.booru.org
 0.0.0.0 rummp.com
@@ -228139,7 +228138,6 @@
 0.0.0.0 www.rule34.world
 0.0.0.0 www.rule34.xxx
 0.0.0.0 www.rule34tube.net
-0.0.0.0 www.rule34video.com
 0.0.0.0 www.ruleporn.com
 0.0.0.0 www.rummp.com
 0.0.0.0 www.rumrunners.us
@@ -266552,8 +266550,6 @@
 0.0.0.0 rule34pornvideo.com
 0.0.0.0 rule34video.co
 0.0.0.0 rule34video.party
-0.0.0.0 ams05-prem.rule34video.com
-0.0.0.0 r34us18-861.rule34video.com
 0.0.0.0 rule34xxx.bond
 0.0.0.0 ruleporn.click
 0.0.0.0 rulertube.com
@@ -282534,7 +282530,6 @@
 0.0.0.0 hentaitokyo.net
 0.0.0.0 doujinza.com
 0.0.0.0 video.rule34.us
-0.0.0.0 s3.rule34video.com
 0.0.0.0 rule34vault.com
 0.0.0.0 rule34.si
 0.0.0.0 sniffies.com
