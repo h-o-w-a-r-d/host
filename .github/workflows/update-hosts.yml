@@ -3,7 +3,7 @@ name: Daily Hosts Merge
 on:
   push:
     paths:
-      - "merge_hosts.py"
+      - "merge.py"
       - "source.json"
       - "whitelist"
   schedule:
