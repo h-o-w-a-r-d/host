@@ -4,7 +4,8 @@ on:
   push:
     paths:
       - "merge.py"
-      - "source.json"
+      - "host_source.json"
+      - "ublacklist_source.json"
       - "whitelist"
   schedule:
     - cron: "30 19 * * *"
