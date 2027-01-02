@@ -1,11 +1,11 @@
 [
   {
-    "name": "名稱",
-    "url": "網址"
+    "name": "壞內容",
+    "url": "https://raw.githubusercontent.com/MisakaMikoto-35c5/ublacklist-rules/refs/heads/master/bad-content.txt"
   },
   {
-    "name": "名稱",
-    "url": "網址"
+    "name": "內容農場",
+    "url": "https://raw.githubusercontent.com/MisakaMikoto-35c5/ublacklist-rules/refs/heads/master/content-farm.txt"
   },
   {
     "name": "名稱",
