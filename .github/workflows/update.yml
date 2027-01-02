@@ -29,7 +29,7 @@ jobs:
         run: uv python install 3.12
 
       - name: Run merge script
-        run: uv run --with requests merge_hosts.py
+        run: uv run --with requests merge.py
 
       - name: Commit and push hosts
         run: |
