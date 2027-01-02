@@ -1,4 +1,4 @@
-name: Daily Hosts Merge
+name: Daily Merge
 
 on:
   push:
